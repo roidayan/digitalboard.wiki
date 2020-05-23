@@ -4,3 +4,4 @@ Digital Board Wiki
 - Create one or more messages
 - Create a screen
 - Attach one or more messages to the screen
+- Use the screen url to view
