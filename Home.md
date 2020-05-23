@@ -13,4 +13,4 @@ Digital Board Wiki
 Shows all assigned msgs
 
 - template2
-Shows a single msg and cycle the assigned msgs
+Cycles the assigned msgs, showing a single msg. the msg featured image will be used as the background image.
