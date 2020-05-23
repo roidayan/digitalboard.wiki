@@ -1,4 +1,5 @@
 Digital Board Wiki
 
-# How to use
-ss
+# How To Use
+- Create one or more messages
+- Create a screen
