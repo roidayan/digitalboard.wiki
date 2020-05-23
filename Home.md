@@ -11,5 +11,6 @@ Digital Board Wiki
 # Templates
 - template1
 Shows all assigned msgs
+
 - template2
-Cycle msgs to show a single msg every X seconds
+Shows a single msg and cycle the assigned msgs
