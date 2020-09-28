@@ -1,6 +1,5 @@
-Digital Board Wiki
-
-# How To Use
+# Digital Board Wiki
+## Basic Usage
 - Create one or more messages
 - Create a screen
 - Choose a digital board template
@@ -8,9 +7,18 @@ Digital Board Wiki
 - Use the screen url for the digital board
 - You can also set a default screen as a static front page
 
-# Templates
-- template1
-Shows all assigned msgs
+Messages are sorted by title and the templates don't show the title.
+The title is being used to select the msgs when editing a screen.
+So to sort msgs on a screen add some prefix to the titles.
 
-- template2
+# Templates
+
+There are no template names currently just template1 and template2.
+
+## Template1
+Shows all assigned msgs.
+First msg with a featured image will set the screen background image.
+
+## Template2
 Cycles the assigned msgs, showing a single msg. the msg featured image will be used as the background image.
+For each msg, the featured image of that msg will be shown.
