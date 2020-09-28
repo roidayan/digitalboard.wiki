@@ -6,7 +6,7 @@ Digital Board Wiki
 - Choose a digital board template
 - Attach one or more messages to the screen
 - Use the screen url for the digital board
-
+- You can also set a default screen as a static front page
 
 # Templates
 - template1
