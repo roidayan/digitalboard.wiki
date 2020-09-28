@@ -11,6 +11,20 @@ Messages are sorted by title and the templates don't show the title.
 The title is being used to select the msgs when editing a screen.
 So to sort msgs on a screen add some prefix to the titles.
 
+# Features
+- Support multiple screens
+- Support for formatted msgs
+- Share msgs between screens
+- Status line with weather, date and time
+- Can remove and readd msgs to screen without deleting the msg
+- Optional news ticker
+- Optional news msgs with shortcode
+- Support for widgets on screens
+- Template support
+- Support for random image with an online image provider
+- Support for showing all msgs or cycle single msg each time with different background image
+- Support for background audio
+
 # Templates
 
 There are no template names currently just template1 and template2.
