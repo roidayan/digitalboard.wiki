@@ -20,7 +20,7 @@ So to sort msgs on a screen add some prefix to the titles.
 - Optional news ticker
 - Optional news msgs with shortcode
 - Support for widgets on screens
-- Template support
+- Template support (check each template for different features)
 - Support for random image with an online image provider
 - Support for showing all msgs or cycle single msg each time with different background image
 - Support for background audio
@@ -36,3 +36,5 @@ First msg with a featured image will set the screen background image.
 ## Template2
 Cycles the assigned msgs, showing a single msg. the msg featured image will be used as the background image.
 For each msg, the featured image of that msg will be shown.
+- Support for automatic Jewish holiday msgs cycle.
+- Support for automatic memorial day msgs. just add date and name. will be shown week before.
