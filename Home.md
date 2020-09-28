@@ -25,6 +25,10 @@ So to sort msgs on a screen add some prefix to the titles.
 - Support for showing all msgs or cycle single msg each time with different background image
 - Support for background audio
 
+## Shortcodes
+- Support for sunrise, sunset
+- Support for Jewish hebrew day, hebrew date, parasha, candle light times
+
 # Templates
 
 There are no template names currently just template1 and template2.
